@@ -18,3 +18,51 @@ public:
         return NULL;
     }
 };
+
+Another Way to Solve this Question
+
+class Solution {
+public:
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+        int length1=0;
+        int length2=0;
+        ListNode*temp=headA;
+
+        while(temp){
+            length1++;
+            temp=temp->next;
+        }
+
+        temp=headB;
+
+        while(temp){
+            length2++;
+            temp=temp->next;
+        }
+
+        int diff=0;
+        ListNode*temp1=headA;
+        ListNode*temp2=headB;
+
+        if(length1>length2){
+            diff=length1-length2;
+            for(int i=0;i<diff;i++){
+                temp1=temp1->next;
+            }
+        }
+        if(length1<length2){
+            diff=length2-length1;
+            for(int i=0;i<diff;i++){
+                temp2=temp2->next;
+            }
+        }
+        while(temp1){
+            if(temp1==temp2){
+                return temp1;
+            }
+            temp1=temp1->next;
+            temp2=temp2->next;
+        }
+        return NULL;
+    }
+};
