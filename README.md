@@ -45,6 +45,7 @@ Each LeetCode problem has its own file/folder.
 Leetcode-Questions/
 │
 ├── Truck Tour/
+├── Append And Delete/
 ├── Question 1/
 ├── Question 7/
 ├── Question 20/
