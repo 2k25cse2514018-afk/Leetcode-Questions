@@ -75,4 +75,5 @@ Leetcode-Questions/
 ├── Question 2487/
 ├── Question 2951/
 ├── Question 3870/
+├── Question 3884/
 └── README.md
