@@ -46,6 +46,7 @@ Leetcode-Questions/
 │
 ├── Truck Tour/
 ├── Append And Delete/
+├── Bigger is Greater/
 ├── Question 1/
 ├── Question 7/
 ├── Question 20/
